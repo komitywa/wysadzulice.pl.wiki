@@ -1,0 +1,1 @@
+REST API of wysadzulice.pl website will occur here.
